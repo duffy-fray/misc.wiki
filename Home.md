@@ -1,3 +1,3 @@
 Welcome to the misc wiki!
 
-[tmux stuff] link
+[tmux stuff](https://github.com/duffy-fray/misc/wiki/tmux-Quick(ish)-Reference)
