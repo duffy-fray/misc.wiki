@@ -1,0 +1,34 @@
+## Github Cheat Sheet
+
+### Done with a feature branch?
+1. Pull into stable w/ Github web UI
+1. From the applications local directory (i.e. ~/code/_applicationName_)
+    1.  Be sure that the deleting branch isn't checked out by checking out stable:
+ 
+            $ git checkout stable
+    1.  Might as well 'pull' to make sure we're up to date and get our newly merged feature into our local:
+
+            $ git pull
+
+    1.  Delete the remote feature branch:
+
+            $ git push origin -delete feature/<featureName>
+
+    1.  Now delete the local feature branch:
+
+            $ git branch -d feature/<featureName>
+
+    1.  Now prune the origin:
+
+            $ git remote prune origin --dry-run
+            $ git remote prune origin
+
+    1.  Check refs with:
+
+            $ git show-ref
+
+    1.  Check branches with
+
+            $ git branch
+            $ git branch -r
+
