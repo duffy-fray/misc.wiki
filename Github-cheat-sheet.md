@@ -32,3 +32,15 @@
             $ git branch
             $ git branch -r
 
+### Catching up to someone else's feature merge?
+1. Checkout Stable
+
+        $ git checkout stable
+1. Prune the old stuff
+
+        $ git remote prune origin --dry-run
+        $ git remote prune origin
+1. Pull stable down into local
+
+        $ git pull origin stable
+
