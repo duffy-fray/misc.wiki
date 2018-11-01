@@ -5,3 +5,5 @@ Welcome to the misc wiki!
 [vim Cheat Sheet](/duffy-fray/misc/wiki/vim-Cheat-Sheet)
 
 [Github Cheat Sheet](https://github.com/duffy-fray/misc/wiki/Github-cheat-sheet)
+
+[Redis Cheat Sheet](https://github.com/duffy-fray/misc/wiki/Redis-cheat-sheet)
