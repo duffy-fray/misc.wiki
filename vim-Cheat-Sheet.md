@@ -26,31 +26,41 @@
 **End of line:**
 <kbd>$</kbd>
 
-End of current word : e
-Beginning of next word : w
+**End of current word:** 
+<kbd>e</kbd>
 
-Insert @ cursor : i
+**Beginning of next word:**
+<kbd>w</kbd>
 
-Insert @ end of line (Append) : a
-Delete Character : x
-Delete entire line : dd
+## Insert / Delete
+**Insert at cursor:**
+<kbd>i</kbd>
 
-Deleting w/ Operator, [number], Motion:
-Delete operator : d
-Delete Motions:
- through beginning of next word : operator , w
- through end of current word : operator , e
- through end of line : operator + <kbd>$</kbd>
- through end of next two words : operator , 2 , e
+**Insert at end of line (Append):**
+<kbd>a</kbd>
+
+**Delete Character:**
+<kbd>x</kbd>
+
+**Delete entire line:**
+<kbd>d</kbd>,<kbd>d</kbd>
+
+## Deleting w/ `Operator, [number], Motion:`
+Delete operator : <code>d</code>
+ * Delete Motions:
+   * through beginning of next word : <code>dw</code>
+   * through end of current word : <code>de</code>
+   * through end of line : <code>d$</code>
+   * through end of next two words : <code>d2e</code>
 
 
-Copy/Paste:
-Cut and paste:
-Position the cursor where you want to begin cutting.
-Press v to select characters (or uppercase V to select whole lines).
-Move the cursor to the end of what you want to cut.
-Press d to cut (or y to copy).
-Move to where you would like to paste.
-Press P to paste before the cursor, or p to paste after.
+## Clipboard:
+**Cut and paste:**
+ * Position the cursor where you want to begin cutting.
+   * Press <code>v</code> to select characters (or uppercase V to select whole lines).
+   * Move the cursor to the end of what you want to cut.
+   * Press <code>d</code> to cut (or <code>y</code> to copy).
+   * Move to where you would like to paste.
+   * Press <kbd>shift + P</kbd> to paste before the cursor, or <kbd>p</kbd> to paste after the cursor.
 
 
