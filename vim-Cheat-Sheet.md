@@ -1,18 +1,31 @@
-vim notes
+# vim notes
 
-Exit (w/o saving): esc, :, q, !, enter
+## Quick-Reference
+**Force Quit (exit without saving):**
+<kbd>esc</kbd>, <code>:q!</code>, <kbd>return</kbd>
 
-Save : esc, :, w, enter
+**Save:**
+<kbd>esc</kbd>, <code>:w</code>, <kbd>return</kbd>
+ 
+**Go-to line 42:**
+<kbd>esc</kbd>, <code>42</code>, <kbd>shift + G</kbd>
 
-Go-to line 42:
-<kbd>esc</kbd>, <kbd>4</kbd>, <kbd>2</kbd>, <kbd>shift</kbd> + <kbd>G</kbd>
+**Find:**
+<kbd>?</kbd>, <code>text</code>, <kbd>n</kbd> (Hitting <kbd>n</kbd> will bring you to the next instance)
 
-Undo Command : u
-Undo entire line : shift + U
-Redo : ctrl + shift + R
+**Undo most recent:**
+<kbd>esc</kbd>, <kbd>u</kbd>
 
-Cursor movement
-End of line : $
+**Undo entire line:**
+<kbd>shift + U</kbd>
+
+**Redo:**
+<kbd>esc</kbd>,<kbd>ctrl + shift + R</kbd>
+
+## Cursor movement
+**End of line:**
+<kbd>$</kbd>
+
 End of current word : e
 Beginning of next word : w
 
