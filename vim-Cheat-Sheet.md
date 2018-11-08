@@ -32,6 +32,8 @@
 **Beginning of next word:**
 <kbd>w</kbd>
 
+[All the righ tnoves](http://vim.wikia.com/wiki/All_the_right_moves)
+
 ## Insert / Delete
 **Insert at cursor:**
 <kbd>i</kbd>
