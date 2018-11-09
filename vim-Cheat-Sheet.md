@@ -1,6 +1,13 @@
 # vim notes
 
 ## Quick-Reference
+
+**Show line numbers**
+<kbd>esc</kbd>,<code>:set number</code>,<kbd>return</kbd>
+
+**Hide line numbers**
+<kbd>esc</kbd>,<code>:set nonumber</code>,<kbd>return</kbd>
+
 **Force Quit (exit without saving):**
 <kbd>esc</kbd>, <code>:q!</code>, <kbd>return</kbd>
 
