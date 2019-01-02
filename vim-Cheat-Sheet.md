@@ -72,5 +72,13 @@ Delete operator : <code>d</code>
    * Press <code>d</code> to cut (or <code>y</code> to copy).
    * Move to where you would like to paste.
    * Press <kbd>shift + P</kbd> to paste before the cursor, or <kbd>p</kbd> to paste after the cursor.
+ * Copy all to clipboard
+gg"*yG
+
+Explanation:
+
+gg to get the cursor to the first character of the file
+"*y to start a yank command to the register * from the first line, until...
+G to go the end of the file
 
 
