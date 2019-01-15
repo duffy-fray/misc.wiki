@@ -1,5 +1,7 @@
 # vim notes
 
+## intelliJ plugin : https://github.com/JetBrains/ideavim
+
 ## Quick-Reference
 
 **Show line numbers**
