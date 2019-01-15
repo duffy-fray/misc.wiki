@@ -1,7 +1,6 @@
 # vim notes
 
-## intelliJ plugin
-[ideavim](https://github.com/JetBrains/ideavim)
+
 
 ## Quick-Reference
 
@@ -84,4 +83,6 @@ gg to get the cursor to the first character of the file
 "*y to start a yank command to the register * from the first line, until...
 G to go the end of the file
 
+## intelliJ plugin
+[ideavim](https://github.com/JetBrains/ideavim)
 
