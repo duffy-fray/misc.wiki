@@ -1,6 +1,7 @@
 # vim notes
 
-## intelliJ plugin : https://github.com/JetBrains/ideavim
+## intelliJ plugin
+(ideavim)[https://github.com/JetBrains/ideavim]
 
 ## Quick-Reference
 
