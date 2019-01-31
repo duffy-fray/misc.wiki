@@ -1,6 +1,6 @@
 Welcome to the misc wiki!
 
-[hikate](/duffy-fray/misc/wiki/hikate)
+[Go! shortcuts](/duffy-fray/misc/wiki/goLang-shortcuts)
 
 [tmux Cheat Sheet](/duffy-fray/misc/wiki/tmux-Quick(ish)-Reference)
 
