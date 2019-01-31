@@ -1,4 +1,4 @@
-
+```shell
 #  Function to format and build go app.
 fb() {
 	echo "Formatting..."
