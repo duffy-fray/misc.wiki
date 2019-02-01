@@ -20,7 +20,7 @@
 <kbd>esc</kbd>, <code>42</code>, <kbd>shift + G</kbd>
 
 **Find:**
-<kbd>?</kbd>, <code>text</code>, <kbd>n</kbd> (Hitting <kbd>n</kbd> will bring you to the next instance)
+<kbd>?</kbd>, <code>text</code>, <kbd>n</kbd> (Hitting <kbd>n</kbd> will bring you to the next instance, <kbd>N</kbd> for the previous instance)
 
 **Undo most recent:**
 <kbd>esc</kbd>, <kbd>u</kbd>
