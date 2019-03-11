@@ -1,3 +1,13 @@
+# Is a device connecting to OvrC?
+$ ssh build0
+$ sudo redis-cli -h prodredis0.jmvmeo.ng.0001.use1.cache.amazonaws.com
+$ keys deviceS*
+
+now, for each key there, do a...
+$ sismember sismember deviceServer|172.16.72.211|3001 D4:6A:91:32:F3:0A
+where D4:6A:91:32:F3:0A is the mac of the device in question, and deviceServer|172.16.72.211|3001 is the key.
+
+
 # Redis and device servers
 
 Get a list of all keys (Don't do this in production!)
