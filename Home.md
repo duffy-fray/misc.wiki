@@ -8,4 +8,4 @@ Welcome to the misc wiki!
 
 [Github Cheat Sheet](https://github.com/duffy-fray/misc/wiki/Github-cheat-sheet)
 
-[Redis Cheat Sheet](https://github.com/duffy-fray/misc/wiki/Redis-cheat-sheet)
+[Redis Cheat Sheet](https://github.com/duffy-fray/misc/wiki/Redis-cheat-sheet-(deprecated))
