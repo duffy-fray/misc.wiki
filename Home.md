@@ -8,4 +8,5 @@ Welcome to the misc wiki!
 
 [Github Cheat Sheet](https://github.com/duffy-fray/misc/wiki/Github-cheat-sheet)
 
-[Redis Cheat Sheet](https://github.com/duffy-fray/misc/wiki/Redis-cheat-sheet-(deprecated))
+[Redis Cheat Sheet](https://snapav.atlassian.net/wiki/spaces/OP/pages/224886787/Redis+Keys)
+[Redis Cheat Sheet (deprecated)](https://github.com/duffy-fray/misc/wiki/Redis-cheat-sheet-(deprecated))
