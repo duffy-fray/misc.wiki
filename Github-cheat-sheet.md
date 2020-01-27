@@ -1,5 +1,11 @@
 ## Github Cheat Sheet
 
+### Delete a local branch
+$ git branch -d OVRC-0000-remove-schedule-status 
+
+### Delete a remote branch
+git push origin --delete OVRC-0000-remove-schedule-status
+
 ### Done with a feature branch?
 1. Pull into stable w/ Github web UI
 1. From the applications local directory (i.e. ~/code/_applicationName_)
